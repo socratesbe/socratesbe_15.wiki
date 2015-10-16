@@ -7,7 +7,8 @@ Twitter: @socrates_be
 Slack: http://slack.softwarecraftsmanship.org/, channel #socrates_be
 
 ### Conference
-* [Code of Conduct](http://socratesbe.org/#codeofconduct)
+* **[Code of Conduct](http://socratesbe.org/#codeofconduct)**
+* **[[Room Sharing]]:** make sure you have a roommate if you're in a twin room
 
 ### Room sharing
 
