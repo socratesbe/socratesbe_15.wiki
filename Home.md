@@ -18,3 +18,6 @@ If you registered for a **single bed in a twin room**, you need to tell us with 
 ### Travel
 * **[[By Car]]**
 * **[[By Public Transportation]]**
+
+### Activities
+Guests staying in the Floreal holiday park have free access to the indoor swimming pool, and outdoor sport fields for basketball, soccer, tennis, pétanque, and an 18-holes mini golf course. More information about the venue [here](http://www.florealgroup.be/en/page/nieuwpoort-en.html).
