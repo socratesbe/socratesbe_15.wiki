@@ -3,7 +3,7 @@ Welcome to the socratesbe_15 wiki!
 Help us organize and make the best out of SoCraTes Belgium 2015!
 
 ### Contact the organizers
-* **Twitter**: @socrates_be
+* **Twitter**: [@socrates_be](https://twitter.com/socrates_be
 * **Slack**: http://slack.softwarecraftsmanship.org/, channel #socrates_be
 
 ### Conference
