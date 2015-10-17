@@ -11,4 +11,4 @@ Build the classic game snake using Functional Reactive Programming (via [Bacon.j
 
 Interactive, preferably in pairs. Some experience with javascript or coffeescript would be very useful, although we can pair people up with knowledgable people if they don't have this experience.
 
-**Interested:** @neomatrix369 (mani)
+**Interested:** @theNeomatrix369 (mani)
