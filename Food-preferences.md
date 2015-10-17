@@ -5,3 +5,4 @@
 # Vegetarian
 
 # Other
+* Stefan Siegl - vegan
