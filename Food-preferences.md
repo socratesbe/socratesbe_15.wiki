@@ -1,6 +1,7 @@
 # No preferences
 * Michel Grootjans
 * Robert Firek
+* Ludovic Pradel
 
 # Vegetarian
 
