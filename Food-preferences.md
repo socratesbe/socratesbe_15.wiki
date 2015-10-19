@@ -2,6 +2,7 @@
 * Michel Grootjans
 * Robert Firek
 * Ludovic Pradel
+* Mathias Verraes
 
 # Vegetarian
 
