@@ -11,4 +11,21 @@ Build the classic game snake using Functional Reactive Programming (via [Bacon.j
 
 Interactive, preferably in pairs. Some experience with javascript or coffeescript would be very useful, although we can pair people up with knowledgable people if they don't have this experience.
 
-**Interested:** [@theNeomatrix369](http://twitter/theNeomatrix369) (Mani)
+**Interested:** 
+- [@theNeomatrix369](http://twitter/theNeomatrix369) (Mani)
+- [@koenmetsu](http://twitter/koenmetsu)
+
+Hands on session: Splitting up a problem into microservices
+---
+
+*Hosted by:*
+- [Erik Talboom](https://twitter.com/talboomerik)
+- [Koen Metsu](https://twitter.com/koenmetsu)
+
+*Duration: around 2 hours*
+
+During this hands-on coding session you will get to explore the domain of poker building microservices in full isolation. You will compete to be the laziest pair in the session by avoiding all behaviour that doesn't really belong in your services and only building what others need from you.
+
+During this session we will do a short modelling exercise on a given problem after which we will split the group in pairs. Each pair chooses their own domain concept to work on and creates a microservice around this concept. When you need something from another concept, you will go and talk to the pair that is implementing this concept and agree on a service contract so that you can continue your implementation. Together we will also agree on how our microservices will communicatie with each other. Preferably in a way that we don't all have to work in the same language.
+
+**Interested:**
