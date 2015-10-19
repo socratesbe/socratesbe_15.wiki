@@ -32,3 +32,15 @@ During this session we will do a short modelling exercise on a given problem aft
 
 **Interested:**
 - [@jovaneyck] (https://twitter.com/jovaneyck)
+
+Journeyman QA
+---
+
+*Hosted by: [Peter Kofler](https://twitter.com/codecopkofler)*
+
+*Duration: half hour*
+
+Crafts(wo)men who have been on Journeyman tour and anybody interested in going on Journeyman tour are invited to discuss expectations, mode, risks and outcome of Journeyman tours. I am interested in sharing expectations with others who have been on tour and open for all questions regarding *your* upcoming tour.
+
+**Interested:** 
+
