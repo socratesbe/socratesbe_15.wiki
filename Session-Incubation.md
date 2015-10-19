@@ -15,6 +15,7 @@ Interactive, preferably in pairs. Some experience with javascript or coffeescrip
 - [@theNeomatrix369](http://twitter/theNeomatrix369) (Mani)
 - [@koenmetsu](http://twitter/koenmetsu)
 - [@talboomerik] (http://twitter/talboomerik)
+- [@jovaneyck] (https://twitter.com/jovaneyck)
 
 Hands on session: Splitting up a problem into microservices
 ---
@@ -30,3 +31,4 @@ During this hands-on coding session you will get to explore the domain of poker 
 During this session we will do a short modelling exercise on a given problem after which we will split the group in pairs. Each pair chooses their own domain concept to work on and creates a microservice around this concept. When you need something from another concept, you will go and talk to the pair that is implementing this concept and agree on a service contract so that you can continue your implementation. Together we will also agree on how our microservices will communicatie with each other. Preferably in a way that we don't all have to work in the same language.
 
 **Interested:**
+- [@jovaneyck] (https://twitter.com/jovaneyck)
