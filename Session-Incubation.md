@@ -14,6 +14,7 @@ Interactive, preferably in pairs. Some experience with javascript or coffeescrip
 **Interested:** 
 - [@theNeomatrix369](http://twitter/theNeomatrix369) (Mani)
 - [@koenmetsu](http://twitter/koenmetsu)
+- [@talboomerik] (http://twitter/talboomerik)
 
 Hands on session: Splitting up a problem into microservices
 ---
