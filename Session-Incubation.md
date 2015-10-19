@@ -32,6 +32,7 @@ During this session we will do a short modelling exercise on a given problem aft
 
 **Interested:**
 - [@jovaneyck] (https://twitter.com/jovaneyck)
+- [@RobertFirek] (https://twitter.com/RobertFirek)
 
 Journeyman QA
 ---
