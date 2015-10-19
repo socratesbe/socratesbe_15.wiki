@@ -10,6 +10,7 @@ Help us organize and make the best out of SoCraTes Belgium 2015!
 * **Hashtag:** [#socratesBE](https://twitter.com/hashtag/socratesBE) (case-insensitive)
 * **[Code of Conduct](http://socratesbe.org/#codeofconduct)**
 * **[[Room Sharing]]:** make sure you have a roommate if you're in a twin room
+* **[[Session incubation]]:** share topics that you want to talk about, sessions you want to give, ...
 
 ### Room sharing
 
