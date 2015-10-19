@@ -42,5 +42,16 @@ Journeyman QA
 
 Crafts(wo)men who have been on Journeyman tour and anybody interested in going on Journeyman tour are invited to discuss expectations, mode, risks and outcome of Journeyman tours. I am interested in sharing expectations with others who have been on tour and open for all questions regarding *your* upcoming tour.
 
-**Interested:** 
+**Interested:**
+
+Pair Programming/ Mob Programming/ Coding Dojo: Outside-In Development
+---
+
+*Hosted by: [Peter Kofler](https://twitter.com/codecopkofler)*
+
+*Duration: around 2 hours*
+
+I want to explore the different ways people do Outside-In development today, following the user interaction through all the parts of the system. Starting from a failing guiding test we will TDD our way deeper and deeper into the problem. The starting code is available in Java and C#.
+
+**Interested:**
 
