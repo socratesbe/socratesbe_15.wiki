@@ -8,3 +8,5 @@ Francis BACQUET @6sko59  | My car       | start 16:00 in Lille| 2 place free
 
  
 ---
+
+sample on socrates-uk : https://github.com/lscc/socrates-uk/wiki/z2015-Arrivals
