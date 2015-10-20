@@ -57,3 +57,40 @@ I want to explore the different ways people do Outside-In development today, fol
 
 **Interested:**
 
+Everyone can write concurrent code using Test Driven Design? Inconceivable!
+---
+
+*Hosted by: [Pascal Van Cauwenberghe](https://twitter.com/pascalvc)*
+
+*Duration: around 1.5-2 hours*
+
+Being able to work on concurrent problems and systems is becoming mandatory for everyone in IT. But it looks insanely hard and our familiar tools (like TDD) don't seem to work.
+
+Come and play part of our Parallel Human Computer. We'll "program" (teach) you using TDD. Once programmed, you'll solve a complicated puzzle easily by collaborating with the other participants "inside" the computer.
+
+You'll see that it's not so hard and really good fun! And maybe you'll start to think differently about systems.
+
+No computers or programming experience required!
+
+**Interested:**
+
+Programming without computers? Inconceivable!
+---
+
+*Hosted by: [Pascal Van Cauwenberghe](https://twitter.com/pascalvc)*
+
+*Duration: TBD*
+
+Teaching design, programming and testing techniques is fun but hard to organize: you need computers with the right environment, everybody uses different languages and libraries...
+
+What if there was a simpler way to teach?
+
+Do you have experience teaching 'techie' subjects without computers? Do you want to simplify and lighten your training exercises? I'm looking for ideas.
+
+Inspiration:
+- the "Everyone can write concurrent code using Test Driven Design? Inconceivable!" session
+- [CS Unplugged](http://csunplugged.org/)
+
+No computers or programming experience required!
+
+**Interested:**
