@@ -1,4 +1,4 @@
-Are you traveling by train? Maybe sharing car? Taxi is needed from the train station to Lille or Dunkerque. Maybe people arriving at approximately the same time can make groups of four to pick up the taxi.
+Are you traveling by train? Maybe sharing car? Taxi is needed from the train station to Nieuwpoort. Maybe people arriving at approximately the same time can make groups of four to pick up the taxi.
 
 Name              | Traveling by | Time of arrival     | Comments
 ------------------|--------------|---------------------|-----------------------
