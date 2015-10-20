@@ -10,7 +10,8 @@ Are you traveling by train? Maybe sharing car? Taxi is needed from the train sta
 Name              | Traveling by | Time of arrival     | Comments
 ------------------|--------------|---------------------|-----------------------
 _Your name [@yourtwitter](https://twitter.com/yourtwitter)_ | _car/train/taxi_ | _e.g: 13:59 Thursday (Moreton-in-Marsh)_ | _e.g:No strict schedule, happy to adapt to share a cab_
-
+---
+Francis BACQUET   | My car       | start 16:00 in Lille| 2 place free
  
 ---
     
