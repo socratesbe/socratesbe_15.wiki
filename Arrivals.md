@@ -15,10 +15,3 @@ Francis BACQUET @6sko59  | My car       | start 16:00 in Lille| 2 place free
 
  
 ---
-    
-
-#### Previous Editions
-
-**[[z2015-Arrivals]]**
-
-**[[z2014-Arrivals]]**
