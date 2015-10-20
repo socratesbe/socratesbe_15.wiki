@@ -16,6 +16,7 @@ Interactive, preferably in pairs. Some experience with javascript or coffeescrip
 - [@koenmetsu](http://twitter/koenmetsu)
 - [@talboomerik] (http://twitter/talboomerik)
 - [@jovaneyck] (https://twitter.com/jovaneyck)
+- [@JeroenDeDauw] (https://twitter.com/JeroenDeDauw)
 
 Hands on session: Splitting up a problem into microservices
 ---
@@ -33,6 +34,7 @@ During this session we will do a short modelling exercise on a given problem aft
 **Interested:**
 - [@jovaneyck] (https://twitter.com/jovaneyck)
 - [@RobertFirek] (https://twitter.com/RobertFirek)
+- [@JeroenDeDauw] (https://twitter.com/JeroenDeDauw)
 
 Journeyman QA
 ---
@@ -45,6 +47,7 @@ Crafts(wo)men who have been on Journeyman tour and anybody interested in going o
 
 **Interested:**
 - [Koen Metsu](https://twitter.com/koenmetsu)
+- [@JeroenDeDauw] (https://twitter.com/JeroenDeDauw)
 
 Pair Programming/ Mob Programming/ Coding Dojo: Outside-In Development
 ---
