@@ -59,6 +59,7 @@ Pair Programming/ Mob Programming/ Coding Dojo: Outside-In Development
 I want to explore the different ways people do Outside-In development today, following the user interaction through all the parts of the system. Starting from a failing guiding test we will TDD our way deeper and deeper into the problem. The starting code is available in Java and C#.
 
 **Interested:**
+- [@jovaneyck] (https://twitter.com/jovaneyck)
 
 Everyone can write concurrent code using Test Driven Design? Inconceivable!
 ---
