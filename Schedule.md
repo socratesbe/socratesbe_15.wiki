@@ -6,7 +6,7 @@
 
 ## Friday
 * **Breakfast:** 08h00 - 10h00
-* **Market place:** 09h30
+* **Market place:** 09h00
 * **Open space:** 10h00 - 13h00
 * **Lunch:** 13h00
 * **Open space:** 14h30 - 18h30
