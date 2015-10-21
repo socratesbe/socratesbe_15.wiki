@@ -6,6 +6,8 @@
 
 # Vegetarian
 
+* Jeroen De Dauw
+
 # Other
 * Stefan Siegl - vegan (Koen: noted)
 * Jason Peper - vegan (already [notified](https://twitter.com/jason_peper/status/655376724448944129)&[noted](https://twitter.com/SoCraTes_BE/status/655455506757058560) via twitter)
