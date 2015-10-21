@@ -4,7 +4,7 @@ Help us organize and make the best out of SoCraTes Belgium 2015!
 
 ### Contact the organizers
 * **Twitter**: [@socrates_be](https://twitter.com/socrates_be)
-* **Slack**: http://slack.softwarecraftsmanship.org/, channel #socrates_be
+* **Slack**: https://softwarecraftsmanship.slack.com, channel #socrates_be Get an invite at http://slack.softwarecraftsmanship.org/
 
 ### Conference
 * **Hashtag:** [#socratesBE](https://twitter.com/hashtag/socratesBE) (case-insensitive)
