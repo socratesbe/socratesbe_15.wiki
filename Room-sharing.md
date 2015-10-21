@@ -2,7 +2,7 @@
 
 Room Member 1             | Room Member 2
 --------------------------|--------------------------
-
+Franziska Sauerwein       | Christoph Neuroth
 
 ### Need a roommate?
 
