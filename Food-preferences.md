@@ -7,6 +7,7 @@
 # Vegetarian
 
 * Jeroen De Dauw
+* Franziska Sauerwein
 
 # Other
 * Stefan Siegl - vegan (Koen: noted)
