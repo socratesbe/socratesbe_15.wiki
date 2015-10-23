@@ -108,7 +108,7 @@ Structure and Interpretation of Computer Programs (SICP) Coding Session
 
 Let's do some of the exercises from the classic programming text, SICP. I'm no expert on this book or Scheme. Let's see what we can figure out together.
 
-Bring a laptop. repl.it will be our minimum viable REPL that we can start using without fuss: https://repl.it/BTXR/languages/scheme
+Bring a laptop. repl.it will be our minimum viable REPL that we can start using without fuss: https://repl.it/languages/scheme
 
 The full text of the book is available on the MIT website:
 https://mitpress.mit.edu/sicp/full-text/book/book.html
