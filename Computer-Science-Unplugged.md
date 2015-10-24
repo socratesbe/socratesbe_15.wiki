@@ -1,7 +1,7 @@
 ## Tools for Teaching
 
 - [Soft(ware)Ball](http://www.softwareball.org/) - simple design, YAGNI, re-use, algorithms
-- [RoboRally](https://boardgamegeek.com/boardgame/18/roborally) - iterative development, continuous improvement, algorithms, feedback
+- [RoboRally](https://boardgamegeek.com/boardgame/18/roborally) - iterative development, continuous improvement, algorithms, feedback.  The game is based on the [RoboRally](https://en.wikipedia.org/wiki/RoboRally) game by [WotC](https://en.wikipedia.org/wiki/Wizards_of_the_Coast) and Daniel Brolund’s ‘[The Empirical Process](http://www.slideshare.net/danielbrolund/the-empirical-process-at-agile-india-2012)’ session.  
 - [Alligator Eggs](http://worrydream.com/AlligatorEggs/) - lambda calculus
 - [The Penny Game](http://www.leansimulations.org/2010/11/penny-game.html) - queuing
 - [TDD and Refactoring with lEGO](http://www.infoq.com/presentations/tdd-lego) - TDD
