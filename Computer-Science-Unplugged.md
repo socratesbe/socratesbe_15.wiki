@@ -8,6 +8,7 @@
 - [The Bottleneck Game](http://www.agilecoach.net/coach-tools/bottleneck-game/) - Queues, bottlenecks, optimization
 - [TDD Concurrent code without computers](http://www.agilecoach.net/coach-tools/concurrent-algorithms/) - TDD, Compositionn, separation of concerns
 - [Test Doubles on Stage](http://agilitateur.azeau.com/post/2014/05/01/Doublures-en-folie) - Unit testing, mocks, stubs, simulators
+- [Computer Science Unplugged](http://csunplugged.org/) - different IT topics explained for schoolchildren with simple props
 
 ## Ideas
 
