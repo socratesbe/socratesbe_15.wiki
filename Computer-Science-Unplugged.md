@@ -1,1 +1,3 @@
-- [Alligator Eggs](http://worrydream.com/AlligatorEggs/)
+- [Soft(ware)Ball](http://www.softwareball.org/) - design, re-use, algorithms
+- [Alligator Eggs](http://worrydream.com/AlligatorEggs/) - lambda calculus
+- [The Penny Game](http://www.leansimulations.org/2010/11/penny-game.html) - queuing
