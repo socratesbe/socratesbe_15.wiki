@@ -31,3 +31,4 @@ More information about the venue [here](http://www.florealgroup.be/en/page/nieuw
 ### Stuff you want to know
 
 * [[Monads]]
+* [[Computer Science Unplugged]]
