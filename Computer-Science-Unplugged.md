@@ -6,7 +6,8 @@
 - [The Penny Game](http://www.leansimulations.org/2010/11/penny-game.html) - queuing
 - [TDD and Refactoring with lEGO](http://www.infoq.com/presentations/tdd-lego) - TDD
 - [The Bottleneck Game](http://www.agilecoach.net/coach-tools/bottleneck-game/) - Queues, bottlenecks, optimization
-- [TDD Concurrent code without computers](http://www.agilecoach.net/coach-tools/concurrent-algorithms/] - TDD, Compositionn, separation of concerns
+- [TDD Concurrent code without computers](http://www.agilecoach.net/coach-tools/concurrent-algorithms/) - TDD, Compositionn, separation of concerns
+- [Test Doubles on Stage](http://agilitateur.azeau.com/post/2014/05/01/Doublures-en-folie) - Unit testing, mocks, stubs, simulators
 
 ## Ideas
 
